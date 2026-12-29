@@ -1,0 +1,498 @@
+KETERANGAN,STATUS_INSPEKSI,SISA_HARI,LABEL
+bw lebar,on air,315,Denda Tidak Sesuai Parameter
+sesuai izin,on air,83,Aman
+ganti perangkat,off air,1049,Kendala Teknis
+bw tidak sesuai izin,on air,83,Denda Tidak Sesuai Parameter
+backup,off air,1074,Kendala Teknis
+bandwidth lebih,on air,291,Denda Tidak Sesuai Parameter
+ganti fo,off air,195,Himbauan Penonaktifan ISR
+sudah fo,off air,1119,Himbauan Penonaktifan ISR
+sesuai izin,on air,657,Aman
+bw tidak sesuai izin,on air,661,Denda Tidak Sesuai Parameter
+sesuai izin,on air,33,Aman
+bandwidth melebar,on air,114,Denda Tidak Sesuai Parameter
+bw tidak sesuai,on air,1325,Denda Tidak Sesuai Parameter
+backup,off air,1325,Kendala Teknis
+perbaikan,off air,261,Kendala Teknis
+sesuai izin,on air,1119,Aman
+migrasi fo,off air,1119,Himbauan Penonaktifan ISR
+bw tidak sesuai,on air,203,Denda Tidak Sesuai Parameter
+backup,off air,1345,Kendala Teknis
+tidak sesuai izin,on air,1593,Denda Tidak Sesuai Parameter
+maintenance,off air,545,Kendala Teknis
+backup,off air,1593,Kendala Teknis
+fiber optik,off air,195,Himbauan Penonaktifan ISR
+sesuai izin,on air,-37,Denda Frekuensi Tidak Berizin
+ganti perangkat,off air,1410,Kendala Teknis
+ganti fo,off air,1122,Himbauan Penonaktifan ISR
+maintenance,off air,1410,Kendala Teknis
+perbaikan,off air,1119,Kendala Teknis
+sudah fo,off air,1410,Himbauan Penonaktifan ISR
+bw tidak sesuai,on air,1119,Denda Tidak Sesuai Parameter
+tidak sesuai izin,on air,1410,Denda Tidak Sesuai Parameter
+tidak digunakan lagi,off air,1119,Himbauan Penonaktifan ISR
+ganti fo,off air,446,Himbauan Penonaktifan ISR
+sesuai izin,on air,163,Aman
+sesuai izin,on air,49,Aman
+sesuai izin,on air,-233,Denda Frekuensi Tidak Berizin
+ganti perangkat,off air,583,Kendala Teknis
+tidak digunakan lagi,off air,1577,Himbauan Penonaktifan ISR
+bw lebar,on air,93,Denda Tidak Sesuai Parameter
+bandwidth lebih,on air,41,Denda Tidak Sesuai Parameter
+sudah fo,off air,1629,Himbauan Penonaktifan ISR
+sesuai izin,on air,101,Aman
+perbaikan,off air,1076,Kendala Teknis
+sesuai izin,on air,1170,Aman
+ganti fo,off air,125,Himbauan Penonaktifan ISR
+fiber optik,off air,125,Himbauan Penonaktifan ISR
+tidak sesuai izin,on air,49,Denda Tidak Sesuai Parameter
+sesuai izin,on air,36,Aman
+bw lebar,on air,436,Denda Tidak Sesuai Parameter
+sudah fo,off air,1762,Himbauan Penonaktifan ISR
+bw lebar,on air,1122,Denda Tidak Sesuai Parameter
+bw tidak sesuai,on air,55,Denda Tidak Sesuai Parameter
+bandwidth melebar,on air,88,Denda Tidak Sesuai Parameter
+bw lebar,on air,983,Denda Tidak Sesuai Parameter
+bw tidak sesuai,on air,646,Denda Tidak Sesuai Parameter
+maintenance,off air,84,Kendala Teknis
+sesuai izin,on air,79,Aman
+bw lebar,on air,84,Denda Tidak Sesuai Parameter
+bandwidth melebar,on air,84,Denda Tidak Sesuai Parameter
+bandwidth lebih,on air,84,Denda Tidak Sesuai Parameter
+bw tidak sesuai izin,on air,84,Denda Tidak Sesuai Parameter
+bw tidak sesuai,on air,84,Denda Tidak Sesuai Parameter
+tidak digunakan lagi,off air,84,Himbauan Penonaktifan ISR
+tidak sesuai izin,on air,84,Denda Tidak Sesuai Parameter
+perbaikan,off air,84,Kendala Teknis
+sesuai izin,on air,79,Aman
+sesuai izin,on air,79,Aman
+tidak digunakan lagi,off air,323,Himbauan Penonaktifan ISR
+tidak sesuai izin,on air,1797,Denda Tidak Sesuai Parameter
+rusak,off air,1188,Kendala Teknis
+sesuai izin,on air,18,SP Jatuh Tempo
+migrasi fiber optik,off air,1115,Himbauan Penonaktifan ISR
+sudah off air,off air,1132,Himbauan Penonaktifan ISR
+maintenance,off air,23,Kendala Teknis
+backup,off air,1103,Kendala Teknis
+perbaikan,off air,1223,Kendala Teknis
+migrasi fiber optik,off air,1403,Himbauan Penonaktifan ISR
+bw lebar,on air,650,Denda Tidak Sesuai Parameter
+bandwidth melebar,on air,118,Denda Tidak Sesuai Parameter
+sesuai izin,on air,-65,Denda Frekuensi Tidak Berizin
+sesuai izin,on air,1031,Aman
+sesuai izin,on air,430,Aman
+tidak sesuai izin,on air,1822,Denda Tidak Sesuai Parameter
+sudah fo,off air,1403,Himbauan Penonaktifan ISR
+perbaikan,off air,1115,Kendala Teknis
+bw tidak sesuai izin,on air,1119,Denda Tidak Sesuai Parameter
+bw tidak sesuai izin,on air,1410,Denda Tidak Sesuai Parameter
+ganti fo,off air,125,Himbauan Penonaktifan ISR
+sesuai izin,on air,1090,Aman
+tidak sesuai izin,on air,1090,Denda Tidak Sesuai Parameter
+bw tidak sesuai,on air,1766,Denda Tidak Sesuai Parameter
+bw tidak sesuai,on air,963,Denda Tidak Sesuai Parameter
+fiber optik,off air,1243,Himbauan Penonaktifan ISR
+tidak digunakan lagi,off air,84,Himbauan Penonaktifan ISR
+bw tidak sesuai izin,on air,84,Denda Tidak Sesuai Parameter
+perbaikan,off air,68,Kendala Teknis
+ganti fo,off air,46,Himbauan Penonaktifan ISR
+fiber optik,off air,1059,Himbauan Penonaktifan ISR
+migrasi fiber optik,off air,642,Himbauan Penonaktifan ISR
+sudah off air,off air,125,Himbauan Penonaktifan ISR
+backup,off air,646,Kendala Teknis
+sesuai izin,on air,1706,Aman
+migrasi fiber optik,off air,1698,Himbauan Penonaktifan ISR
+fiber optik,off air,1698,Himbauan Penonaktifan ISR
+sudah off air,off air,1636,Himbauan Penonaktifan ISR
+sesuai izin,on air,-120,Denda Frekuensi Tidak Berizin
+ganti fo,off air,1712,Himbauan Penonaktifan ISR
+migrasi fo,off air,203,Himbauan Penonaktifan ISR
+sudah fo,off air,203,Himbauan Penonaktifan ISR
+fiber optik,off air,1794,Himbauan Penonaktifan ISR
+bandwidth lebih,on air,1706,Denda Tidak Sesuai Parameter
+migrasi fo,off air,2,Himbauan Penonaktifan ISR
+migrasi fo,off air,158,Himbauan Penonaktifan ISR
+sudah fo,off air,55,Himbauan Penonaktifan ISR
+migrasi fo,off air,55,Himbauan Penonaktifan ISR
+bw tidak sesuai,on air,318,Denda Tidak Sesuai Parameter
+bandwidth lebih,on air,984,Denda Tidak Sesuai Parameter
+bw lebar,on air,1412,Denda Tidak Sesuai Parameter
+sudah fo,off air,88,Himbauan Penonaktifan ISR
+rusak,off air,1333,Kendala Teknis
+bw lebar,on air,1703,Denda Tidak Sesuai Parameter
+sesuai izin,on air,-114,Denda Frekuensi Tidak Berizin
+bandwidth melebar,on air,976,Denda Tidak Sesuai Parameter
+sesuai izin,on air,51,Aman
+bandwidth lebih,on air,51,Denda Tidak Sesuai Parameter
+ganti fo,off air,9,Himbauan Penonaktifan ISR
+sudah off air,off air,1111,Himbauan Penonaktifan ISR
+bandwidth melebar,on air,51,Denda Tidak Sesuai Parameter
+migrasi fo,off air,84,Himbauan Penonaktifan ISR
+ganti fo,off air,84,Himbauan Penonaktifan ISR
+migrasi fo,off air,118,Himbauan Penonaktifan ISR
+ganti fo,off air,1132,Himbauan Penonaktifan ISR
+sudah off air,off air,1103,Himbauan Penonaktifan ISR
+bw tidak sesuai,on air,1377,Denda Tidak Sesuai Parameter
+sudah off air,off air,1377,Himbauan Penonaktifan ISR
+bw tidak sesuai,on air,84,Denda Tidak Sesuai Parameter
+tidak sesuai izin,on air,84,Denda Tidak Sesuai Parameter
+bw tidak sesuai izin,on air,84,Denda Tidak Sesuai Parameter
+tidak digunakan lagi,off air,84,Himbauan Penonaktifan ISR
+maintenance,off air,84,Kendala Teknis
+migrasi fo,off air,84,Himbauan Penonaktifan ISR
+rusak,off air,84,Kendala Teknis
+sudah fo,off air,84,Himbauan Penonaktifan ISR
+ganti fo,off air,84,Himbauan Penonaktifan ISR
+fiber optik,off air,84,Himbauan Penonaktifan ISR
+bw lebar,on air,84,Denda Tidak Sesuai Parameter
+sudah off air,off air,84,Himbauan Penonaktifan ISR
+sudah off air,off air,84,Himbauan Penonaktifan ISR
+maintenance,off air,84,Kendala Teknis
+perbaikan,off air,84,Kendala Teknis
+fiber optik,off air,1642,Himbauan Penonaktifan ISR
+sudah fo,off air,55,Himbauan Penonaktifan ISR
+maintenance,off air,1338,Kendala Teknis
+backup,off air,1642,Kendala Teknis
+bw tidak sesuai izin,on air,218,Denda Tidak Sesuai Parameter
+tidak digunakan lagi,off air,1789,Himbauan Penonaktifan ISR
+migrasi fiber optik,off air,83,Himbauan Penonaktifan ISR
+sesuai izin,on air,642,Aman
+fiber optik,off air,1684,Himbauan Penonaktifan ISR
+backup,off air,1629,Kendala Teknis
+sesuai izin,on air,101,Aman
+perbaikan,off air,1577,Kendala Teknis
+ganti fo,off air,49,Himbauan Penonaktifan ISR
+sudah fo,off air,1718,Himbauan Penonaktifan ISR
+backup,off air,1754,Kendala Teknis
+perbaikan,off air,1766,Kendala Teknis
+sudah off air,off air,1605,Himbauan Penonaktifan ISR
+sudah fo,off air,1717,Himbauan Penonaktifan ISR
+ganti perangkat,off air,36,Kendala Teknis
+sudah fo,off air,1710,Himbauan Penonaktifan ISR
+migrasi fiber optik,off air,1510,Himbauan Penonaktifan ISR
+maintenance,off air,1510,Kendala Teknis
+sudah off air,off air,1510,Himbauan Penonaktifan ISR
+tidak sesuai izin,on air,1119,Denda Tidak Sesuai Parameter
+backup,off air,1119,Kendala Teknis
+sesuai izin,on air,33,Aman
+sesuai izin,on air,18,SP Jatuh Tempo
+sesuai izin,on air,158,Aman
+bandwidth lebih,on air,1683,Denda Tidak Sesuai Parameter
+bw tidak sesuai,on air,310,Denda Tidak Sesuai Parameter
+sesuai izin,on air,79,Aman
+bw tidak sesuai izin,on air,1595,Denda Tidak Sesuai Parameter
+migrasi fiber optik,off air,503,Himbauan Penonaktifan ISR
+bandwidth melebar,on air,553,Denda Tidak Sesuai Parameter
+sudah off air,off air,1360,Himbauan Penonaktifan ISR
+backup,off air,84,Kendala Teknis
+perbaikan,off air,84,Kendala Teknis
+ganti fo,off air,317,Himbauan Penonaktifan ISR
+fiber optik,off air,1347,Himbauan Penonaktifan ISR
+bw tidak sesuai,on air,1683,Denda Tidak Sesuai Parameter
+bw tidak sesuai izin,on air,310,Denda Tidak Sesuai Parameter
+perbaikan,off air,1685,Kendala Teknis
+migrasi fo,off air,84,Himbauan Penonaktifan ISR
+sudah fo,off air,84,Himbauan Penonaktifan ISR
+ganti fo,off air,84,Himbauan Penonaktifan ISR
+migrasi fo,off air,317,Himbauan Penonaktifan ISR
+bw lebar,on air,84,Denda Tidak Sesuai Parameter
+bandwidth lebih,on air,84,Denda Tidak Sesuai Parameter
+migrasi fiber optik,off air,84,Himbauan Penonaktifan ISR
+sudah off air,off air,84,Himbauan Penonaktifan ISR
+ganti fo,off air,1616,Himbauan Penonaktifan ISR
+ganti fo,off air,646,Himbauan Penonaktifan ISR
+sudah fo,off air,117,Himbauan Penonaktifan ISR
+maintenance,off air,49,Kendala Teknis
+sudah fo,off air,1495,Himbauan Penonaktifan ISR
+sesuai izin,on air,646,Aman
+ganti fo,off air,633,Himbauan Penonaktifan ISR
+bw tidak sesuai,on air,553,Denda Tidak Sesuai Parameter
+sesuai izin,on air,34,Aman
+bandwidth melebar,on air,633,Denda Tidak Sesuai Parameter
+bandwidth melebar,on air,1656,Denda Tidak Sesuai Parameter
+bw tidak sesuai,on air,68,Denda Tidak Sesuai Parameter
+tidak sesuai izin,on air,1712,Denda Tidak Sesuai Parameter
+maintenance,off air,1119,Kendala Teknis
+ganti perangkat,off air,1122,Kendala Teknis
+bandwidth melebar,on air,1223,Denda Tidak Sesuai Parameter
+bw lebar,on air,1119,Denda Tidak Sesuai Parameter
+rusak,off air,1122,Kendala Teknis
+sudah off air,off air,1732,Himbauan Penonaktifan ISR
+maintenance,off air,1671,Kendala Teknis
+maintenance,off air,1782,Kendala Teknis
+backup,off air,49,Kendala Teknis
+sesuai izin,on air,646,Aman
+bandwidth melebar,on air,74,Denda Tidak Sesuai Parameter
+bw lebar,on air,1510,Denda Tidak Sesuai Parameter
+sudah off air,off air,36,Himbauan Penonaktifan ISR
+sudah fo,off air,36,Himbauan Penonaktifan ISR
+migrasi fiber optik,off air,104,Himbauan Penonaktifan ISR
+bw tidak sesuai,on air,1698,Denda Tidak Sesuai Parameter
+migrasi fo,off air,1822,Himbauan Penonaktifan ISR
+backup,off air,122,Kendala Teknis
+sudah off air,off air,1419,Himbauan Penonaktifan ISR
+sudah fo,off air,1683,Himbauan Penonaktifan ISR
+sesuai izin,on air,-123,Denda Frekuensi Tidak Berizin
+fiber optik,off air,122,Himbauan Penonaktifan ISR
+migrasi fo,off air,1703,Himbauan Penonaktifan ISR
+bandwidth melebar,on air,961,Denda Tidak Sesuai Parameter
+rusak,off air,1488,Kendala Teknis
+sesuai izin,on air,88,Aman
+maintenance,off air,1650,Kendala Teknis
+bandwidth lebih,on air,921,Denda Tidak Sesuai Parameter
+bw tidak sesuai izin,on air,1031,Denda Tidak Sesuai Parameter
+bandwidth melebar,on air,1425,Denda Tidak Sesuai Parameter
+sesuai izin,on air,1760,Aman
+maintenance,off air,92,Kendala Teknis
+backup,off air,84,Kendala Teknis
+sesuai izin,on air,79,Aman
+migrasi fiber optik,off air,84,Himbauan Penonaktifan ISR
+fiber optik,off air,84,Himbauan Penonaktifan ISR
+bw tidak sesuai izin,on air,315,Denda Tidak Sesuai Parameter
+bandwidth melebar,on air,163,Denda Tidak Sesuai Parameter
+bw lebar,on air,755,Denda Tidak Sesuai Parameter
+rusak,off air,59,Kendala Teknis
+sesuai izin,on air,79,Aman
+bandwidth lebih,on air,84,Denda Tidak Sesuai Parameter
+bandwidth melebar,on air,84,Denda Tidak Sesuai Parameter
+maintenance,off air,84,Kendala Teknis
+fiber optik,off air,84,Himbauan Penonaktifan ISR
+sudah fo,off air,84,Himbauan Penonaktifan ISR
+ganti fo,off air,84,Himbauan Penonaktifan ISR
+bandwidth melebar,on air,84,Denda Tidak Sesuai Parameter
+bw tidak sesuai,on air,84,Denda Tidak Sesuai Parameter
+bandwidth lebih,on air,84,Denda Tidak Sesuai Parameter
+bw tidak sesuai izin,on air,84,Denda Tidak Sesuai Parameter
+tidak digunakan lagi,off air,116,Himbauan Penonaktifan ISR
+perbaikan,off air,84,Kendala Teknis
+sesuai izin,on air,79,Aman
+bandwidth lebih,on air,1501,Denda Tidak Sesuai Parameter
+sesuai izin,on air,84,Aman
+bandwidth melebar,on air,84,Denda Tidak Sesuai Parameter
+migrasi fo,off air,84,Himbauan Penonaktifan ISR
+sudah fo,off air,84,Himbauan Penonaktifan ISR
+fiber optik,off air,84,Himbauan Penonaktifan ISR
+migrasi fiber optik,off air,84,Himbauan Penonaktifan ISR
+sudah off air,off air,84,Himbauan Penonaktifan ISR
+backup,off air,84,Kendala Teknis
+maintenance,off air,84,Kendala Teknis
+backup,off air,1138,Kendala Teknis
+fiber optik,off air,1138,Himbauan Penonaktifan ISR
+ganti fo,off air,1326,Himbauan Penonaktifan ISR
+migrasi fiber optik,off air,1326,Himbauan Penonaktifan ISR
+bw lebar,on air,1698,Denda Tidak Sesuai Parameter
+bw tidak sesuai izin,on air,1698,Denda Tidak Sesuai Parameter
+tidak sesuai izin,on air,83,Denda Tidak Sesuai Parameter
+bandwidth lebih,on air,1430,Denda Tidak Sesuai Parameter
+fiber optik,off air,29,Himbauan Penonaktifan ISR
+migrasi fiber optik,off air,29,Himbauan Penonaktifan ISR
+sudah off air,off air,116,Himbauan Penonaktifan ISR
+bw tidak sesuai izin,on air,1278,Denda Tidak Sesuai Parameter
+tidak digunakan lagi,off air,1403,Himbauan Penonaktifan ISR
+fiber optik,off air,1161,Himbauan Penonaktifan ISR
+sudah off air,off air,1278,Himbauan Penonaktifan ISR
+tidak sesuai izin,on air,1119,Denda Tidak Sesuai Parameter
+migrasi fo,off air,1410,Himbauan Penonaktifan ISR
+sudah fo,off air,1403,Himbauan Penonaktifan ISR
+sudah off air,off air,1145,Himbauan Penonaktifan ISR
+bw lebar,on air,1119,Denda Tidak Sesuai Parameter
+bandwidth lebih,on air,1119,Denda Tidak Sesuai Parameter
+bw tidak sesuai,on air,1119,Denda Tidak Sesuai Parameter
+bw tidak sesuai izin,on air,1145,Denda Tidak Sesuai Parameter
+sesuai izin,on air,1223,Aman
+bandwidth melebar,on air,1223,Denda Tidak Sesuai Parameter
+bw lebar,on air,661,Denda Tidak Sesuai Parameter
+bandwidth lebih,on air,661,Denda Tidak Sesuai Parameter
+migrasi fo,off air,1119,Himbauan Penonaktifan ISR
+migrasi fo,off air,36,Himbauan Penonaktifan ISR
+bw tidak sesuai izin,on air,233,Denda Tidak Sesuai Parameter
+tidak digunakan lagi,off air,1615,Himbauan Penonaktifan ISR
+bw tidak sesuai izin,on air,1313,Denda Tidak Sesuai Parameter
+fiber optik,off air,1615,Himbauan Penonaktifan ISR
+bandwidth lebih,on air,0,Denda Tidak Sesuai Parameter
+sudah off air,off air,345,Himbauan Penonaktifan ISR
+migrasi fiber optik,off air,345,Himbauan Penonaktifan ISR
+backup,off air,1675,Kendala Teknis
+bandwidth lebih,on air,157,Denda Tidak Sesuai Parameter
+bw tidak sesuai,on air,1031,Denda Tidak Sesuai Parameter
+bw tidak sesuai izin,on air,1783,Denda Tidak Sesuai Parameter
+bw tidak sesuai izin,on air,1733,Denda Tidak Sesuai Parameter
+tidak sesuai izin,on air,84,Denda Tidak Sesuai Parameter
+backup,off air,40,Kendala Teknis
+maintenance,off air,1789,Kendala Teknis
+maintenance,off air,23,Kendala Teknis
+migrasi fiber optik,off air,23,Himbauan Penonaktifan ISR
+ganti perangkat,off air,1629,Kendala Teknis
+bandwidth lebih,on air,313,Denda Tidak Sesuai Parameter
+migrasi fo,off air,1333,Himbauan Penonaktifan ISR
+rusak,off air,52,Kendala Teknis
+migrasi fo,off air,1119,Himbauan Penonaktifan ISR
+ganti fo,off air,125,Himbauan Penonaktifan ISR
+perbaikan,off air,68,Kendala Teknis
+bw tidak sesuai,on air,84,Denda Tidak Sesuai Parameter
+ganti perangkat,off air,84,Kendala Teknis
+backup,off air,84,Kendala Teknis
+migrasi fiber optik,off air,698,Himbauan Penonaktifan ISR
+ganti fo,off air,26,Himbauan Penonaktifan ISR
+sesuai izin,on air,-5,Denda Frekuensi Tidak Berizin
+sudah off air,off air,2,Himbauan Penonaktifan ISR
+backup,off air,1091,Kendala Teknis
+bw lebar,on air,96,Denda Tidak Sesuai Parameter
+ganti perangkat,off air,416,Kendala Teknis
+perbaikan,off air,545,Kendala Teknis
+rusak,off air,950,Kendala Teknis
+perbaikan,off air,1608,Kendala Teknis
+bw tidak sesuai izin,on air,1753,Denda Tidak Sesuai Parameter
+sesuai izin,on air,84,Aman
+sesuai izin,on air,1733,Aman
+ganti perangkat,off air,84,Kendala Teknis
+bw tidak sesuai,on air,84,Denda Tidak Sesuai Parameter
+rusak,off air,84,Kendala Teknis
+bandwidth melebar,on air,52,Denda Tidak Sesuai Parameter
+bw lebar,on air,52,Denda Tidak Sesuai Parameter
+bandwidth lebih,on air,52,Denda Tidak Sesuai Parameter
+bw tidak sesuai,on air,1119,Denda Tidak Sesuai Parameter
+migrasi fiber optik,off air,36,Himbauan Penonaktifan ISR
+sesuai izin,on air,79,Aman
+bandwidth lebih,on air,1510,Denda Tidak Sesuai Parameter
+sudah off air,off air,84,Himbauan Penonaktifan ISR
+sesuai izin,on air,891,Aman
+migrasi fo,off air,335,Himbauan Penonaktifan ISR
+maintenance,off air,310,Kendala Teknis
+perbaikan,off air,1034,Kendala Teknis
+ganti perangkat,off air,132,Kendala Teknis
+backup,off air,133,Kendala Teknis
+bw lebar,on air,310,Denda Tidak Sesuai Parameter
+sesuai izin,on air,79,Aman
+bw tidak sesuai,on air,1034,Denda Tidak Sesuai Parameter
+migrasi fo,off air,84,Himbauan Penonaktifan ISR
+ganti fo,off air,84,Himbauan Penonaktifan ISR
+bandwidth lebih,on air,96,Denda Tidak Sesuai Parameter
+rusak,off air,440,Kendala Teknis
+sesuai izin,on air,18,SP Jatuh Tempo
+bandwidth lebih,on air,145,Denda Tidak Sesuai Parameter
+sudah off air,off air,1789,Himbauan Penonaktifan ISR
+sesuai izin,on air,1789,Aman
+sudah fo,off air,60,Himbauan Penonaktifan ISR
+ganti perangkat,off air,335,Kendala Teknis
+fiber optik,off air,1310,Himbauan Penonaktifan ISR
+ganti fo,off air,1686,Himbauan Penonaktifan ISR
+sudah fo,off air,1373,Himbauan Penonaktifan ISR
+backup,off air,84,Kendala Teknis
+sesuai izin,on air,84,Aman
+sudah off air,off air,961,Himbauan Penonaktifan ISR
+sesuai izin,on air,449,Aman
+ganti perangkat,off air,619,Kendala Teknis
+migrasi fo,off air,156,Himbauan Penonaktifan ISR
+bandwidth melebar,on air,35,Denda Tidak Sesuai Parameter
+sesuai izin,on air,1595,Aman
+tidak digunakan lagi,off air,17,Himbauan Penonaktifan ISR
+sudah fo,off air,17,Himbauan Penonaktifan ISR
+fiber optik,off air,17,Himbauan Penonaktifan ISR
+bandwidth lebih,on air,72,Denda Tidak Sesuai Parameter
+bandwidth lebih,on air,84,Denda Tidak Sesuai Parameter
+migrasi fiber optik,off air,84,Himbauan Penonaktifan ISR
+sesuai izin,on air,1031,Aman
+fiber optik,off air,29,Himbauan Penonaktifan ISR
+bandwidth melebar,on air,1127,Denda Tidak Sesuai Parameter
+sesuai izin,on air,42,Aman
+ganti fo,off air,1127,Himbauan Penonaktifan ISR
+fiber optik,off air,42,Himbauan Penonaktifan ISR
+sesuai izin,on air,444,Aman
+perbaikan,off air,84,Kendala Teknis
+migrasi fo,off air,84,Himbauan Penonaktifan ISR
+tidak digunakan lagi,off air,1310,Himbauan Penonaktifan ISR
+sudah fo,off air,117,Himbauan Penonaktifan ISR
+migrasi fo,off air,117,Himbauan Penonaktifan ISR
+migrasi fiber optik,off air,6,Himbauan Penonaktifan ISR
+migrasi fiber optik,off air,84,Himbauan Penonaktifan ISR
+fiber optik,off air,1642,Himbauan Penonaktifan ISR
+tidak digunakan lagi,off air,60,Himbauan Penonaktifan ISR
+sudah off air,off air,6,Himbauan Penonaktifan ISR
+maintenance,off air,156,Kendala Teknis
+sesuai izin,on air,444,Aman
+sesuai izin,on air,84,Aman
+sesuai izin,on air,79,Aman
+bw tidak sesuai,on air,961,Denda Tidak Sesuai Parameter
+bandwidth lebih,on air,830,Denda Tidak Sesuai Parameter
+ganti fo,off air,830,Himbauan Penonaktifan ISR
+bandwidth melebar,on air,1643,Denda Tidak Sesuai Parameter
+sesuai izin,on air,-226,Denda Frekuensi Tidak Berizin
+fiber optik,off air,1629,Himbauan Penonaktifan ISR
+bw lebar,on air,84,Denda Tidak Sesuai Parameter
+tidak sesuai izin,on air,165,Denda Tidak Sesuai Parameter
+sesuai izin,on air,84,Aman
+sesuai izin,on air,79,Aman
+bw lebar,on air,84,Denda Tidak Sesuai Parameter
+bandwidth melebar,on air,84,Denda Tidak Sesuai Parameter
+sesuai izin,on air,84,Aman
+tidak digunakan lagi,off air,1373,Himbauan Penonaktifan ISR
+migrasi fiber optik,off air,449,Himbauan Penonaktifan ISR
+sesuai izin,on air,301,Aman
+sudah fo,off air,5,Himbauan Penonaktifan ISR
+perbaikan,off air,1349,Kendala Teknis
+ganti fo,off air,224,Himbauan Penonaktifan ISR
+migrasi fo,off air,976,Himbauan Penonaktifan ISR
+sesuai izin,on air,-63,Denda Frekuensi Tidak Berizin
+rusak,off air,1349,Kendala Teknis
+sesuai izin,on air,-190,Denda Frekuensi Tidak Berizin
+bw tidak sesuai izin,on air,1616,Denda Tidak Sesuai Parameter
+migrasi fiber optik,off air,1655,Himbauan Penonaktifan ISR
+migrasi fo,off air,928,Himbauan Penonaktifan ISR
+fiber optik,off air,961,Himbauan Penonaktifan ISR
+ganti perangkat,off air,224,Kendala Teknis
+perbaikan,off air,1090,Kendala Teknis
+migrasi fo,off air,1605,Himbauan Penonaktifan ISR
+rusak,off air,1605,Kendala Teknis
+sesuai izin,on air,1493,Aman
+bw tidak sesuai izin,on air,1419,Denda Tidak Sesuai Parameter
+tidak digunakan lagi,off air,1480,Himbauan Penonaktifan ISR
+sesuai izin,on air,74,Aman
+migrasi fiber optik,off air,1419,Himbauan Penonaktifan ISR
+rusak,off air,1762,Kendala Teknis
+sesuai izin,on air,65,Aman
+sesuai izin,on air,65,Aman
+bandwidth lebih,on air,1753,Denda Tidak Sesuai Parameter
+migrasi fo,off air,1338,Himbauan Penonaktifan ISR
+bandwidth melebar,on air,1766,Denda Tidak Sesuai Parameter
+perbaikan,off air,1830,Kendala Teknis
+maintenance,off air,97,Kendala Teknis
+ganti fo,off air,1586,Himbauan Penonaktifan ISR
+maintenance,off air,1616,Kendala Teknis
+bandwidth melebar,on air,1753,Denda Tidak Sesuai Parameter
+perbaikan,off air,281,Kendala Teknis
+fiber optik,off air,1170,Himbauan Penonaktifan ISR
+sesuai izin,on air,310,Aman
+maintenance,off air,458,Kendala Teknis
+backup,off air,136,Kendala Teknis
+bw tidak sesuai,on air,458,Denda Tidak Sesuai Parameter
+bw tidak sesuai izin,on air,136,Denda Tidak Sesuai Parameter
+backup,off air,446,Kendala Teknis
+rusak,off air,1789,Kendala Teknis
+migrasi fo,off air,5,Himbauan Penonaktifan ISR
+sesuai izin,on air,20,SP Jatuh Tempo
+sesuai izin,on air,1116,Aman
+maintenance,off air,863,Kendala Teknis
+maintenance,off air,961,Kendala Teknis
+bw tidak sesuai izin,on air,1504,Denda Tidak Sesuai Parameter
+sudah fo,off air,165,Himbauan Penonaktifan ISR
+tidak sesuai izin,on air,165,Denda Tidak Sesuai Parameter
+bw tidak sesuai izin,on air,1789,Denda Tidak Sesuai Parameter
+sesuai izin,on air,1753,Aman
+bandwidth melebar,on air,1797,Denda Tidak Sesuai Parameter
+bw lebar,on air,1466,Denda Tidak Sesuai Parameter
+perbaikan,off air,1466,Kendala Teknis
+fiber optik,off air,1090,Himbauan Penonaktifan ISR
+perbaikan,off air,539,Kendala Teknis
+backup,off air,193,Kendala Teknis
+fiber optik,off air,1629,Himbauan Penonaktifan ISR
+bw lebar,on air,21,Denda Tidak Sesuai Parameter
+sesuai izin,on air,-28,Denda Frekuensi Tidak Berizin
+ganti perangkat,off air,1319,Kendala Teknis
+bw lebar,on air,1229,Denda Tidak Sesuai Parameter
+migrasi fiber optik,off air,1767,Himbauan Penonaktifan ISR
+perbaikan,off air,1170,Kendala Teknis
+ganti fo,off air,5,Himbauan Penonaktifan ISR
+sesuai izin,on air,98,Aman
+sudah fo,off air,288,Himbauan Penonaktifan ISR
+bw tidak sesuai,on air,96,Denda Tidak Sesuai Parameter
